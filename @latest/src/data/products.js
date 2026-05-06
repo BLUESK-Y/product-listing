@@ -1,0 +1,68 @@
+const products = [
+  {
+    id: 1,
+    name: 'Wireless Headphones',
+    price: 999,
+    category: 'Electronics',
+    rating: 4.5,
+    image: 'https://www.bbassets.com/media/uploads/p/xxl/40338187_1-boat-40mm-drivers-boat-signature-sound-25-hours-playtime-beast-mode-low-latency-bluetooth-v52-adaptive-fit-dual-pairing-type-c-interface-voice-assistant.jpg',
+  },
+  {
+    id: 2,
+    name: 'Running Shoes',
+    price: 1500,
+    category: 'Sports',
+    rating: 4.2,
+    image: 'https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRafqe_E30Bw_hFcC7yTncn_D2hRiMHjMoZsRoG2yWQCXUigqlbFIfqYYC0vkd8uMW6v4mV1PECR_DnERXvFGWCVSWZXX5IpOKco7nyqjhbidDxCSu5I8su',
+  },
+  {
+    id: 3,
+    name: 'Coffee Maker',
+    price: 799,
+    category: 'Kitchen',
+    rating: 4.7,
+    image: 'https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTFqbpk8wHS3-k3ImFqd78AbaKgHjdQtwvf2cz1_yyfKVLr5M6DJbwkNTlwyiKgVJveZozpGJhQSJgc7IPosJQuahheX8553g',
+  },
+  {
+    id: 4,
+    name: 'Bluetooth Speaker',
+    price: 1200,
+    category: 'Electronics',
+    rating: 4.3,
+    image: 'https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQ8iZX_9xmnOXQDC8aNN9p_MsLOcQHlAGzroaZIl3OZ_cWMjSoX-ECNSishVGWSxFyCiFcwiMmdjrSdi6XCE7JbDSs1QhThpvzFiXwfHPI9-EoqpZaHH-h6-D0',
+  },
+  {
+    id: 5,
+    name: 'Yoga Mat',
+    price: 400,
+    category: 'Sports',
+    rating: 4.0,
+    image: 'https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQLeCknCHXPsEYlvrqcaOccKN6IK4OFJhpvWU0R1Du_0T492JOkmtg2ZW3oUWcxt_wRkr4QOCbfmQSXwBOF_AqbP8Fov8YlueOJSP2ldqmtKHSkQw1qhz8O6pY',
+  },
+  {
+    id: 6,
+    name: 'Air Fryer',
+    price: 2500,
+    category: 'Kitchen',
+    rating: 4.8,
+    image: 'https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSLLmh5taoVjVqwC9TBCWFu0D5OiTjZvC1MQ-oew5c4lVR_XgiQX6GGjECss3FxDCB136nJcubmFH9bomU7LouLvyio6kKAjI2zOC1ZqXb-29SVXboeH8VekA',
+  },
+  {
+    id: 7,
+    name: 'Smart Watch',
+    price: 3000,
+    category: 'Electronics',
+    rating: 4.6,
+    image: 'https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTiNL1TQbduW9m_unehZvFfiXej631bZSMYcrFlJdifuBa1Ddr7Rpkm8_ntkYXEfLjScbp32pe-jKN5VQXF_WvZXC3sVYVOvyYFgnNlcrvAdW59PdTXkegt',
+  },
+  {
+    id: 8,
+    name: 'Water Bottle',
+    price: 250,
+    category: 'Sports',
+    rating: 3.9,
+    image: 'https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSRvdfLZLwaX8k7Hu5E98_GqIRwCxqWGqXstQnyjddr6ifcmD7PGjXMkgPU-QtscO4DVxU1nvLFmkQimovhCjwHJJ1wSdK6MNjbjE2epNcd2wRAnSDkU3PgT-he',
+  },
+];
+
+export default products;
